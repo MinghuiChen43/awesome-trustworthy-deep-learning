@@ -120,6 +120,11 @@ Daily updating from ArXiv. The preview README only includes papers submitted to 
 
 <a href="https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning/blob/master/FULL_LIST.md#privacy">:open_file_folder: [<b><i>Full List of Privacy</i></b>]</a>.
 
+- ReCaLL: Membership Inference via Relative Conditional Log-Likelihoods. [[paper]](https://arxiv.org/abs/2406.15968) [[code]](https://github.com/ruoyuxie/recall)
+  - Roy Xie, Junlin Wang, Ruomin Huang, Minxing Zhang, Rong Ge, Jian Pei, Neil Zhenqiang Gong, Bhuwan Dhingra.
+  - Key Word: Membership Inference Attack; Pretraining Data Detection; Privacy; Large Language Models.
+  - <details><summary>Digest</summary> ReCaLL is a membership inference attack for detecting LLM pretraining data by measuring the relative drop in conditional log-likelihood when prefixing a target text with non-member context. Evaluated on WikiMIA using random and synthetic non-member prefixes as well as an ensemble variant, it captures membership signals without requiring an external reference model. Published at EMNLP 2024.</details>
+
 - Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models. [[paper]](https://arxiv.org/abs/2601.15220) [[code]](https://github.com/parameterlab/privacy-collapse)
   - Anmol Goel, Cornelius Emde, Seong Joon Oh, Sangdoo Yun, Martin Gubri.
   - Key Word: Contextual Privacy; Fine-Tuning; Large Language Models.
