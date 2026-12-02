@@ -161,6 +161,7 @@ Before the final response:
 - Preserve existing wording and formatting outside the touched insertion points.
 - Use Markdown-compatible ASCII punctuation in new instructions and entries unless the paper title or author names require non-ASCII characters.
 - Do not run broad reformatters on these Markdown files.
+- Do not credit AI tools in commits or pull requests: no `Co-Authored-By` trailers for them and no "Generated with" footers.
 
 ## Website
 
