@@ -27,16 +27,16 @@
   const isMac = /Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || '');
 
   const ICON = {
-    ext: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>',
-    chev: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>',
-    x: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>',
-    check: '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg>',
-    arrow: '<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 3h7v7M11 3L3 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>',
+    ext: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5l-7 7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    chev: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    x: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    check: '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    arrow: '<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 3h7v7M11 3L3 11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     gh: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>',
-    copy: '<svg viewBox="0 0 14 14" aria-hidden="true"><rect x="4.5" y="4.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M2.5 9V2.5H9" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="square"/></svg>',
-    prev: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.5 3l-3 3 3 3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>',
-    next: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 3l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>',
-    globe: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M2 8h12M8 2v12" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
+    copy: '<svg viewBox="0 0 14 14" aria-hidden="true"><rect x="4.75" y="4.75" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M2.5 9.2V4a1.5 1.5 0 011.5-1.5h5.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>',
+    prev: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M7.5 3l-3 3 3 3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    next: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 3l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    globe: '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M2 8h12M8 2c2 1.8 2.8 3.8 2.8 6S10 12.2 8 14c-2-1.8-2.8-3.8-2.8-6S6 3.8 8 2z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
   };
 
   // ------------------------------------------------------------------- data
@@ -839,7 +839,7 @@
       <article class="paper-row" style="--c:${topicVar(p.topic)}" data-id="${esc(p.id)}"${readIds.has(p.id) ? ' data-read="true"' : ''}>
         <span class="row-date"><span class="row-rom" title="${esc(t.name)}">${dot(p.topic)}</span><span>${shortDate(p)}</span></span>
         <div class="row-main">
-          <h3 class="row-title"><a href="${paperHref(p)}" data-open="${esc(p.id)}">${highlight(p.title, terms)}</a></h3>
+          <h3 class="row-title"><a href="${paperHref(p)}" data-open="${esc(p.id)}" title="${esc(p.title)}">${highlight(p.title, terms)}</a></h3>
           <div class="row-sub">
             <span>${esc(p.authors.slice(0, 3).join(', '))}${p.authors.length > 3 ? ' et al.' : ''}</span>
             ${p.venue ? `<span class="row-venue">${esc(p.venue)}</span>` : ''}
@@ -1852,25 +1852,13 @@
   if (narrowControls.addEventListener) narrowControls.addEventListener('change', onNarrowChange);
   else if (narrowControls.addListener) narrowControls.addListener(onNarrowChange);
 
-  // Follow the OS theme live until the visitor picks one explicitly
-  if (window.matchMedia) {
-    const mq = matchMedia('(prefers-color-scheme: dark)');
-    const follow = (e) => {
-      const saved = readLS('tdl-theme');
-      if (saved === 'dark' || saved === 'light') return;
-      document.documentElement.dataset.theme = e.matches ? 'dark' : 'light';
-      updateThemeButton();
-    };
-    if (mq.addEventListener) mq.addEventListener('change', follow);
-  }
-
   function updateThemeButton() {
     const dark = document.documentElement.dataset.theme === 'dark';
     const label = dark ? 'Switch to light theme' : 'Switch to dark theme';
     $('#theme-toggle').setAttribute('aria-label', label);
     $('#theme-toggle').setAttribute('title', label);
     const meta = $('#theme-color');
-    if (meta) meta.setAttribute('content', dark ? '#131313' : '#ffffff');
+    if (meta) meta.setAttribute('content', dark ? '#08090a' : '#ffffff');
   }
 
   function toggleTrends() {
@@ -2103,7 +2091,7 @@
         const io = new IntersectionObserver((entries) => {
           heroSearchVisible = Boolean(entries[0] && entries[0].isIntersecting);
           syncTopbarSearchVisibility();
-        }, { rootMargin: '-60px 0px 0px 0px', threshold: 0.05 });
+        }, { rootMargin: '-64px 0px 0px 0px', threshold: 0.05 });
         io.observe(heroForm);
       }
     }

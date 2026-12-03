@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Awesome Trustworthy Deep Learning</title>
   <meta name="description" content="A community-curated reading list of trustworthy deep learning papers on robustness, privacy, fairness, interpretability, and alignment, each with a short digest.">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" id="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" id="theme-color" content="#08090a">
   <meta property="og:title" content="Awesome Trustworthy Deep Learning">
   <meta property="og:description" content="Explore, search, and read digests for 1,200+ curated papers and 120+ resources on trustworthy deep learning.">
   <meta property="og:type" content="website">
@@ -14,17 +14,15 @@
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem('tdl-theme');
-        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
-        document.getElementById('theme-color').setAttribute('content', theme === 'dark' ? '#131313' : '#ffffff');
+        // Dark is the default; only a saved choice of light changes it
+        if (localStorage.getItem('tdl-theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+          document.getElementById('theme-color').setAttribute('content', '#ffffff');
+        }
       } catch (e) {}
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body data-view="papers">
@@ -65,7 +63,7 @@
             <path d="M12.8 12.8L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
           </svg>
         </button>
-        <button class="topbar-icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle dark theme">
+        <button class="topbar-icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
           <svg class="i-sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.4 1.4M14.3 14.3l1.4 1.4M4.3 15.7l1.4-1.4M14.3 5.7l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
           <svg class="i-moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 12.1A6.6 6.6 0 017.9 4a6.6 6.6 0 108.1 8.1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter"/></svg>
         </button>
@@ -339,7 +337,7 @@
         <div class="container subpage-head-grid">
           <div class="subpage-head-main">
             <h1 id="about-title" class="display-headline display-headline-sub">Contribute</h1>
-            <p class="subpage-lede">Awesome Trustworthy Deep Learning is maintained collaboratively on GitHub—every merged pull request to <code>README.md</code> rebuilds this site automatically.</p>
+            <p class="subpage-lede">Awesome Trustworthy Deep Learning is maintained collaboratively on GitHub. Every merged pull request to <code>README.md</code> rebuilds this site automatically.</p>
             <div class="subpage-meta-row">
               <a class="btn btn-primary btn-sm" href="https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning/compare" target="_blank" rel="noopener">
                 <span>Open a pull request</span>
