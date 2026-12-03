@@ -219,6 +219,11 @@ Daily updating from ArXiv. The preview README only includes papers submitted to 
   - Key Word: Sparse Autoencoders; Manifold; Superposition.
   - <details><summary>Digest</summary> The paper argues that sparse autoencoders often fail to capture concepts as clean, independent directions because many concepts instead lie on low-dimensional manifolds with continuous geometry. It shows that SAEs can represent such manifolds either globally, using a compact group of atoms whose span contains the whole manifold, or locally, using many features that tile different regions. Empirically, SAEs often mix these strategies in a fragmented “dilution” regime, which explains why manifold structure is hard to see from individual features. The authors conclude that interpretability should focus on coherent groups of atoms and geometric structures, rather than isolated directions.
 
+- Selecting Decision-Relevant Concepts in Reinforcement Learning. [[paper]](https://arxiv.org/abs/2604.04808)
+  - Naveen Raman, Stephanie Milani, Fei Fang.
+  - Key Word: Concept-Based Interpretability; Concept Bottleneck Policies; Reinforcement Learning; State Abstraction.
+  - <details><summary>Digest</summary> Interpretable concept-based policies usually require practitioners to hand-pick which human-understandable concepts an agent reasons with. This paper frames concept selection as state abstraction: a concept is decision-relevant if removing it would make the agent confuse states that need different actions. The resulting Decision-Relevant Selection (DRS) algorithm comes with performance bounds, recovers manually curated concept sets while matching or beating their performance, and makes test-time concept interventions more effective on RL benchmarks and real-world healthcare environments.</details>
+
 - Symmetry in language statistics shapes the geometry of model representations. [[paper]](https://arxiv.org/abs/2602.15029)
   - Dhruva Karkada, Daniel J. Korchinski, Andres Nava, Matthieu Wyart, Yasaman Bahri.
   - Key Word: Representational Manifolds; Statistical Symmetry.
