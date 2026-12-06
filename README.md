@@ -15,7 +15,7 @@ Daily updating from ArXiv. The preview README only includes papers submitted to 
 
 :globe_with_meridians: **Browse, search and filter all papers by year, topic, venue and keyword on the [website](https://minghuichen43.github.io/awesome-trustworthy-deep-learning/).**
 
-![avatar](img/DALL·E%202024-01-15%2015.52.09%20-%20An%20artistic%20representation%20of%20a%20secure%20network,%20symbolizing%20trust%20in%20deep%20learning,%20with%20padlocks%20and%20firewalls%20integrated%20into%20neural%20pathways.%20Set%20i.png "Created by DALLE")
+<!-- ![avatar](img/DALL·E%202024-01-15%2015.52.09%20-%20An%20artistic%20representation%20of%20a%20secure%20network,%20symbolizing%20trust%20in%20deep%20learning,%20with%20padlocks%20and%20firewalls%20integrated%20into%20neural%20pathways.%20Set%20i.png "Created by DALLE") -->
 
 
 # Table of Contents
