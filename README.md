@@ -117,6 +117,11 @@ Daily updating from ArXiv. The preview README only includes papers submitted to 
 
 <a href="https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning/blob/master/FULL_LIST.md#poisoning-attacks-and-defenses">:open_file_folder: [<b><i>Full List of Poisoning Attacks and Defenses</i></b>]</a>.
 
+- Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? [[paper]](https://arxiv.org/abs/2612.04093) [[code]](https://github.com/HeartyHaven/Bench-DoReMi)
+  - Lang Gao, Shangxuan Chen, Jinghui Zhang, Chenxi Wang, Xiuying Chen.
+  - Key Word: Model Repair; Backdoor Removal; Label Noise; Shortcut Learning; Weight Editing; Large Language Models.
+  - <details><summary>Digest</summary> Bench-DoReMi is a benchmark of 65 faulty domain models across seven domains and three modalities covering backdoors, flipped labels, shortcuts, missing classes or subgroups, and deployment faults. It evaluates whether LLMs can repair targeted errors by directly editing model weights without retraining while preserving performance on other inputs. Across seven leading open and closed LLMs, repair success depends heavily on tool access and fault disclosure: models pass 62% of trials when the fault is disclosed and the target model can be run, but success drops sharply to 4% when given only the weights. The findings show that while frontier LLMs can fix some faulty or poisoned models with sufficient context and code tools, reliable weight-level repair under tight resource limits remains challenging.</details>
+
 
 ## Privacy
 
