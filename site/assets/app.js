@@ -1594,7 +1594,7 @@
         <div class="about-section-head">
           <div>
             <h2>How to contribute</h2>
-            <p>Three ways to add a paper, toolbox, or workshop. Pick whichever suits you.</p>
+            <p>Please submit papers, resources, and fixes via a pull request directly rather than opening an issue.</p>
           </div>
         </div>
 
@@ -1604,21 +1604,11 @@
               <div class="contrib-row-head">
                 <h3>Open a pull request</h3>
                 <div class="contrib-row-actions">
+                  <a class="text-btn" href="${repo}/edit/master/README.md" target="_blank" rel="noopener">Edit README.md</a>
                   <a class="text-btn" href="${repo}/compare" target="_blank" rel="noopener">Start a PR</a>
                 </div>
               </div>
-              <p>Fork the repo and add your entry under the matching topic in <code>README.md</code> (ordered newest-first by initial arXiv date). Verify with <code>python3 scripts/build_site.py --check</code>.</p>
-            </article>
-
-            <article class="contrib-row">
-              <div class="contrib-row-head">
-                <h3>Suggest via issue or email</h3>
-                <div class="contrib-row-actions">
-                  <a class="text-btn" href="${repo}/issues/new" target="_blank" rel="noopener">Open an issue</a>
-                  <a class="text-btn" href="mailto:ming_hui.chen@outlook.com">Email</a>
-                </div>
-              </div>
-              <p>Recommend a paper, toolbox, or workshop—or flag a typo, broken link, or conference venue update without editing Markdown directly.</p>
+              <p>Edit <code>README.md</code> directly on GitHub or from a fork under the matching topic (ordered newest-first by initial arXiv date), then open a pull request. Verify locally with <code>python3 scripts/build_site.py --check</code>.</p>
             </article>
 
             <article class="contrib-row">
@@ -1628,7 +1618,18 @@
                   <a class="text-btn" href="${repo}/blob/master/AGENTS.md" target="_blank" rel="noopener">View AGENTS.md</a>
                 </div>
               </div>
-              <p>The repo ships with <code>AGENTS.md</code> so coding agents fetch arXiv metadata, check duplicates, pick the topic, write a digest, and insert cleanly.</p>
+              <p>The repo ships with <code>AGENTS.md</code> so coding agents fetch arXiv metadata, check duplicates, pick the topic, write a digest, and prepare a pull request cleanly.</p>
+            </article>
+
+            <article class="contrib-row">
+              <div class="contrib-row-head">
+                <h3>Questions or feedback</h3>
+                <div class="contrib-row-actions">
+                  <a class="text-btn" href="${repo}/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener">Guide</a>
+                  <a class="text-btn" href="mailto:ming_hui.chen@outlook.com">Email</a>
+                </div>
+              </div>
+              <p>Use a pull request for paper recommendations, typos, broken links, or venue updates—PRs are much easier to review and merge than issues. Reach out by email for general questions.</p>
             </article>
           </div>
 

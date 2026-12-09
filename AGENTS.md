@@ -8,6 +8,12 @@ This repository is a curated Awesome list for trustworthy deep learning papers. 
 
 Do not edit `FULL_LIST.md` during the default arXiv-paper workflow unless the user explicitly asks for a full-list update. Preserve the current Markdown style, table of contents, badges, image links, and non-paper resource sections unless the user explicitly asks to edit them.
 
+## Submitting Contributions
+
+- Submit paper additions, resource additions, and metadata fixes directly as a **pull request** against `master` (editing `README.md`), rather than opening a GitHub issue.
+- Do not open a GitHub issue to recommend a paper or request a Markdown edit unless the maintainer explicitly asks for one.
+- Keep pull requests narrowly scoped to the requested addition or correction, and validate parsing with `python3 scripts/build_site.py --check`.
+
 ## Default Task: Add an arXiv Paper
 
 When the user gives an arXiv abstract link and asks to use this project's agent instructions, add the paper end-to-end unless it is already present.
@@ -149,9 +155,10 @@ Add accepted arXiv papers to `README.md` only.
 
 ### 7. Validate Before Finishing
 
-Before the final response:
+Before the final response or opening a pull request:
 
 - Re-run the duplicate search for the arXiv ID.
+- Run `python3 scripts/build_site.py --check` to verify the new entry parses cleanly.
 - Inspect `git diff -- README.md AGENTS.md`.
 - Confirm that `README.md` was edited, or explain why no edit was needed.
 

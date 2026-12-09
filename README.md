@@ -752,21 +752,30 @@ Daily updating from ArXiv. The preview README only includes papers submitted to 
 
 # Contributing
 
-Welcome to recommend paper that you find interesting and focused on trustworthy deep learning. You can submit an issue or contact me via [[email]](mailto:ming_hui.chen@outlook.com). Also, if there are any errors in the paper information, please feel free to correct me.
+Contributions are welcome! To recommend a paper, add a resource, or fix paper information, please **open a pull request directly** against `README.md` instead of opening an issue (PRs are much easier to review and merge). See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`AGENTS.md`](AGENTS.md) for details, or reach out via [[email]](mailto:ming_hui.chen@outlook.com) for general questions.
 
-Formatting (The order of the papers is reversed based on the initial submission time to arXiv)
-- Paper Title [[paper]](https://arxiv.org/abs/xxxx.xxxx)
-  - Authors. *Published Conference or Journal*
-  - Key Word: XXX.
-  - <details><summary>Digest</summary> XXXXXX
+Formatting (ordered newest-first by initial arXiv submission date):
+
+```markdown
+- Paper Title. [[paper]](https://arxiv.org/abs/xxxx.xxxxx)
+  - Author One, Author Two, Author Three.
+  - Key Word: Keyword One; Keyword Two; Keyword Three.
+  - <details><summary>Digest</summary> Concise 2-4 sentence summary derived from the abstract.</details>
+```
+
+Before opening a pull request, you can verify that your entry parses cleanly with:
+
+```bash
+python3 scripts/build_site.py --check
+```
 
 ## Agent-Assisted Updates
 
-This repository includes `AGENTS.md` to make arXiv paper additions reproducible with Codex/Claude. From the repository root, ask Codex/Claude:
+This repository includes [`AGENTS.md`](AGENTS.md) to make arXiv paper additions reproducible with coding agents (such as Codex or Claude). Fork/clone the repository, ask your agent from the repository root, and open a pull request directly:
 
 ```text
 Use this project's AGENTS.md. Add this arXiv paper to README.md:
 https://arxiv.org/abs/xxxx.xxxxx
 ```
 
-Codex should fetch arXiv metadata, check duplicates in `README.md`, choose the most suitable paper category, create the title/authors/keywords/digest entry, and insert it in reverse order by initial arXiv submission date. By default, this workflow updates `README.md` only.
+The agent should fetch arXiv metadata, check duplicates in `README.md`, choose the most suitable paper category, create the title/authors/keywords/digest entry, insert it in reverse order by initial arXiv submission date, validate with `python3 scripts/build_site.py --check`, and prepare a pull request directly rather than opening an issue. By default, this workflow updates `README.md` only.
