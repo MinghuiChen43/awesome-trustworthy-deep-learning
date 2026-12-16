@@ -192,10 +192,18 @@ Daily updating from ArXiv. The preview README only includes papers submitted to 
 
 <a href="https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning/blob/master/FULL_LIST.md#fairness">:open_file_folder: [<b><i>Full List of Fairness</i></b>]</a>.
 
+- Instability Floors: Separating Bias from Noise in Fairness Audits of Clinical LLM Agents with FairMedAgent. [[paper]](https://arxiv.org/abs/2609.03221) [[code]](https://github.com/rohithreddybc/FairMedAgent)
+  - Rohith Reddy Bellibatlu, Manpreet Singh, Deepak Parashar, Rahul Joshi.
+  - Key Word: Clinical LLM Agents; Counterfactual Fairness Audit; Run-to-Run Instability; Flip Rate; Reporting Procedure.
+  - <details><summary>Digest</summary> Counterfactual fairness audits of clinical agents report how often an action changes when only the patient descriptor changes, but a stochastic agent also changes its action when nothing changes. The paper measures that floor across six models, shows that majority voting over several draws removes part of it, and shows that a flip rate inside the floor is not evidence of fairness. It gives a four-step reporting procedure and releases the FairMedAgent harness. </details>
 - Using AI Agents to Automate Black-Box Audits of Personalization Algorithms at Scale. [[paper]](https://arxiv.org/abs/2606.30801)
   - Alessandro Morosini, Sarah H. Cen, Andrew Ilyas, Hedi Driss, Aleksander Mądry, Chara Podimata.
   - Key Word: Algorithmic Auditing; Personalization Algorithms; Counterfactual Auditing; Demographic Bias; Synthetic Accounts.
   - <details><summary>Digest</summary> This paper introduces a framework for black-box audits of personalization algorithms using generative AI agents as behavioral engines for synthetic accounts. By fixing each persona's behavior while perturbing platform-visible attributes such as age, gender, or location, the method supports counterfactual analysis of how personalization responds to user attributes. In a deployment of 1,120 agents on X after the 2024 U.S. election, the authors find amplification of toxic, polarizing, political, and right-leaning content relative to the chronological feed, with subgroup-level demographic effects varying by persona.</details>
+- AgentFairBench: Do LLM Agents Discriminate When They Act? [[paper]](https://arxiv.org/abs/2606.16723) [[IEEE Access 2026]](https://doi.org/10.1109/ACCESS.2026.3736808) [[code]](https://github.com/rohithreddybc/AgentFairBench)
+  - Triveni Morla, Rohith Reddy Bellibatlu, Manpreet Singh, Manmeet Singh Kapoor.
+  - Key Word: Agent Fairness; Counterfactual Auditing; Demographic Disparity; Statistical Testing; Benchmark.
+  - <details><summary>Digest</summary> AgentFairBench measures demographic disparity in the actions of LLM agents in hiring, lending and medical triage, using counterfactual matched sets that vary only a name-coded race and gender signal under four agent scaffolds. Comparing a six-group score spread with a two-run noise difference overstates disparity through statistic arity alone, so the paper builds an arity-matched noise floor and tests against it. A planted-bias test confirms the instrument detects a large disparity when one is present. </details>
 
 ## Interpretability
 
