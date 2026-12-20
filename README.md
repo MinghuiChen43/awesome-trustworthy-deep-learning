@@ -581,6 +581,9 @@ Daily updating from ArXiv. The preview README only includes papers submitted to 
 
 ## Other Toolboxes
 
+- [abstainkit](https://github.com/freeknowledge2/abstainkit) ![ ](https://img.shields.io/github/stars/freeknowledge2/abstainkit)
+  - A NumPy library for post-hoc temperature scaling, calibration metrics, and Mahalanobis-distance out-of-distribution abstention from the logits and features of a trained classifier.
+
 - [DSTZ](https://github.com/ztxtech/dstz) ![ ](https://img.shields.io/github/stars/ztxtech/dstz)
   - A Python library for Dempster-Shafer evidence theory, belief functions, random permutation sets, random graph sets, and evidential deep learning.
 
